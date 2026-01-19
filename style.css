@@ -1,0 +1,184 @@
+/* =========================
+   RESET GLOBAL
+   ========================= */
+* {
+    margin: 0;                 /* Supprime marges par défaut */
+    padding: 0;                /* Supprime paddings par défaut */
+    box-sizing: border-box;    /* Calcul propre des tailles */
+}
+
+/* =========================
+   BODY
+   ========================= */
+body {
+    font-family: "Segoe UI", Arial, sans-serif; /* Police moderne et lisible */
+    background-color: #eef2f7;                  /* Fond gris clair élégant */
+    color: #1f2933;                             /* Texte gris foncé */
+    line-height: 1.7;                           /* Confort de lecture */
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.wiki-header {
+    background: linear-gradient(
+        to right,
+        #0f172a,
+        #1e293b
+    );                                          /* Dégradé bleu foncé élégant */
+    color: #ffffff;                             /* Texte blanc */
+    padding: 35px 20px;                         /* Espace interne */
+    text-align: center;                         /* Centrage du texte */
+    border-bottom: 5px solid #cba135;           /* Ligne or (CR7) */
+}
+
+.wiki-header h1 {
+    font-size: 2.8rem;                          /* Titre principal fort */
+    margin-bottom: 10px;                        /* Espace sous le titre */
+}
+
+.subtitle {
+    font-size: 1.1rem;                          /* Sous-titre plus petit */
+    color: #e5e7eb;                             /* Blanc adouci */
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+.wiki-nav {
+    margin-bottom: 20px;                        /* Séparation menu / titre */
+}
+
+.wiki-nav a {
+    color: #facc15;                             /* Jaune-or attractif */
+    text-decoration: none;                      /* Pas de soulignement */
+    margin: 0 12px;                             /* Espacement horizontal */
+    font-weight: 600;                           /* Texte plus visible */
+}
+
+.wiki-nav a:hover {
+    color: #ffffff;                             /* Blanc au survol */
+    text-decoration: underline;                 /* Accessibilité */
+}
+
+/* =========================
+   CONTENEUR PRINCIPAL
+   ========================= */
+.container {
+    max-width: 1200px;                          /* Largeur confortable */
+    margin: 40px auto;                          /* Centrage vertical/horizontal */
+    display: flex;                              /* Mise en colonnes */
+    gap: 30px;                                  /* Espace entre colonnes */
+    padding: 0 20px;
+}
+
+/* =========================
+   INFOBOX
+   ========================= */
+.infobox {
+    width: 300px;                               /* Largeur stable */
+    background-color: #f8fafc;                  /* Fond clair distinct */
+    border: 2px solid #cba135;                  /* Bordure or */
+    border-radius: 8px;                         /* Coins arrondis */
+    padding: 20px;
+}
+
+.infobox h2 {
+    font-size: 1.2rem;
+    color: #0f172a;                             /* Bleu foncé */
+    border-bottom: 2px solid #cba135;           /* Séparation or */
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.infobox ul {
+    list-style: none;                           /* Supprime puces */
+}
+
+.infobox li {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   CONTENU PRINCIPAL
+   ========================= */
+.content {
+    flex: 1;                                    /* Prend tout l’espace restant */
+    background-color: #ffffff;                  /* Fond blanc */
+    border-radius: 10px;                        /* Coins doux */
+    padding: 35px;                              /* Aération */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);    /* Ombre élégante */
+}
+
+/* =========================
+   SECTIONS
+   ========================= */
+.content section {
+    margin-bottom: 35px;                        /* Séparation visuelle */
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;           /* Ligne légère */
+}
+
+.content section:last-child {
+    border-bottom: none;                        /* Pas de ligne finale */
+}
+
+/* =========================
+   TITRES
+   ========================= */
+.content h2 {
+    font-size: 1.7rem;                          /* Hiérarchie claire */
+    color: #0f172a;                             /* Bleu foncé */
+    margin-bottom: 15px;
+}
+
+.content h3 {
+    font-size: 1.25rem;
+    color: #2563eb;                             /* Bleu vif */
+    margin: 15px 0 8px;
+}
+
+/* =========================
+   TEXTE
+   ========================= */
+.content p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   LISTES
+   ========================= */
+.content ul {
+    margin-left: 20px;
+}
+
+.content li {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.wiki-footer {
+    background-color: #0f172a;                  /* Bleu très foncé */
+    color: #e5e7eb;                             /* Gris clair */
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;                 /* Colonne sur mobile */
+    }
+
+    .infobox {
+        width: 100%;                            /* Largeur complète */
+    }
+}
